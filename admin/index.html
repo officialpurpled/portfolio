@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+
+  <script>
+    let token = localStorage.getItem('token');
+
+    // const getToken = async (params) => {
+    //   token = await cookieStore.get('token')
+    //   console.log(token)
+    // }
+    // getToken()
+
+    if (!token) {
+      window.location.href = "../login"
+    }
+  </script>
+</head>
+
+<body>
+  <h2>Welcome to the admin page</h2>
+
+  <div>
+    <h1>User Information</h1>
+    <div id="userInfo">
+      loading....
+    </div>
+  </div>
+
+
+
+  <script>
+    fetch("http://localhost:5000/api/user")
+      .then(res => {
+        if (!res.ok) return
+
+        const data = res.json()
+      }).then(data => {
+        const user = data.data
+        document.getElementById("userInfo").innerHTML = `
+          <img src="${user.poster.url}" alt="${user.username.split(' ')[1]}">
+          <p>Username : ${user.username} </p>
+          <p>Email : ${user.email} </p>
+        `
+      })
+
+  </script>
+</body>
+
+</html>
