@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="login.css">
+  <link rel="stylesheet" href="/login/login.css">
 </head>
 
 <body>
@@ -41,7 +41,7 @@
           <h1>Sign in</h1>
           <p class="form-intro">Enter your details to continue to the admin panel.</p>
 
-          <form class="login-form">
+          <form class="login-form" id="login-form">
             <div class="field">
               <label for="email">Email address</label>
               <input id="email" name="email" type="email" autocomplete="email" placeholder="admin@example.com" required>
@@ -76,13 +76,15 @@
               <a href="mailto:officialpurpled@gmail.com?subject=Password%20reset%20request">Forgot password?</a>
             </div>
 
-            <button class="primary-button" type="button">Sign in</button>
+            <button class="primary-button" type="submit">Sign in</button>
+
+            <div class="status-box" hidden></div>
 
             <div class="divider">
               <span>or continue with</span>
             </div>
 
-            <button id="googleBtn" class="google-button">
+            <button id="googleBtn" class="google-button" type="button">
               <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false">
                 <path fill="#4285F4"
                   d="M21.35 12.2c0-.74-.07-1.45-.19-2.13H12v4.03h5.24a4.48 4.48 0 0 1-1.94 2.94v2.61h3.14c1.84-1.7 2.91-4.21 2.91-7.45Z">
@@ -105,7 +107,7 @@
   </main>
 
   <script src="https://unpkg.com/lucide@latest"></script>
-  <script src="login.js"></script>
+  <script src="/login/login.js"></script>
 </body>
 
 </html>
