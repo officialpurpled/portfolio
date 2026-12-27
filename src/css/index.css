@@ -1,0 +1,36 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding-top: 70px;
+  min-width: 320px;
+  background: #20204d;
+  font-family: Roboto, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+::selection {
+  background: #6366f1;
+  color: #fff;
+}
+
+@keyframes ring {
+  0%, 100% { transform: rotate(5deg); }
+  10%, 30% { transform: rotate(-6deg); }
+  20%, 40%, 50% { transform: rotate(5deg); }
+}
+
+@keyframes blink {
+  0%, 20%, 100% { opacity: 1; }
+  10% { opacity: .2; }
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateX(-50%) translateY(0); }
+  50% { transform: translateX(-50%) translateY(5px); }
+}
