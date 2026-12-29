@@ -18,8 +18,7 @@ export function AuthProvider({ children }) {
         setUser(profile)
       } catch (error) {
         console.log('context: ', error.message)
-
-        // localStorage.removeItem('authToken')
+        localStorage.removeItem('authToken')
         setUser(null)
       } finally {
         setLoading(false)

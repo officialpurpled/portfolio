@@ -1,5 +1,5 @@
 // const API_ORIGIN = 'https://portfolio-backend-k6ex.onrender.com'
-const API_ORIGIN = 'https://localhost:5000'
+export const API_ORIGIN = 'http://localhost:5000'
 const PROJECTS_URL = `${API_ORIGIN}/api/projects`
 const projectImages = import.meta.glob('../assets/images/gallery/*', {
   query: '?url',
@@ -65,7 +65,7 @@ async function fetchProfile() {
   }
 
   return {
-    name: payload.data.name,
+    name: payload.data.username,
     email: payload.data.email,
   }
 }

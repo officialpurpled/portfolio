@@ -1,9 +1,9 @@
 import { AuthContext } from "@/context/AuthContext"
 import { Button, Container, Text } from "@chakra-ui/react"
-import { useContext, useEffect } from "react"
+import { useContext } from "react"
 import { Navigate } from "react-router-dom"
 
-function ProtectedPage() {
+function AdminPage() {
   const { user, setUser, loading } = useContext(AuthContext)
 
   if (loading) {
@@ -16,22 +16,17 @@ function ProtectedPage() {
 
   return (
     <Container>
-      <Text>Welcome {user?.name}!</Text>
+      <Text>Welcome {user.name}!</Text>
+      <Text as='span'>Email {user.email}!</Text>
+
       <Button onClick={() => {
-        setUser({
-          name: 'Olamilekan',
-          email: 'admin@portfolio.com'
-        })
-      }}>
-        Change User
-      </Button>
-      <Button onClick={() => {
+        localStorage.removeItem('authToken')
         setUser(null)
       }}>
-        Log Out User
+        Log Out
       </Button>
     </Container>
   )
 }
 
-export default ProtectedPage
+export default AdminPage
