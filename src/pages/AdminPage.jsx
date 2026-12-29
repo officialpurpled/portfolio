@@ -1,7 +1,7 @@
 import { AuthContext } from "@/context/AuthContext"
 import { Button, Container, Text } from "@chakra-ui/react"
 import { useContext } from "react"
-import { Navigate } from "react-router-dom"
+import { Navigate, Outlet } from "react-router-dom"
 
 function AdminPage() {
   const { user, setUser, loading } = useContext(AuthContext)
@@ -25,6 +25,8 @@ function AdminPage() {
       }}>
         Log Out
       </Button>
+
+      <Outlet />
     </Container>
   )
 }

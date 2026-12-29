@@ -8,8 +8,12 @@ function App() {
     <Router>
       <Routes>
         <Route Route path="/" element={<PublicPage />} />
-        <Route Route path="/admin" element={<AdminPage />} />
         <Route Route path="/login" element={<LoginPage />} />
+        <Route Route path="/admin" element={<AdminPage />} >
+          <Route index element={<h2>Dashboard</h2>} />
+          <Route path='projects' element={<h2>Projects</h2>} />
+          <Route path='profile' element={<h2>Profile</h2>} />
+        </Route>
       </Routes>
     </Router>
   )
