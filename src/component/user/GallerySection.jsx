@@ -6,18 +6,18 @@ import {
   useListbox,
 } from '@chakra-ui/react'
 import { ArrowUpRight, Check, ClockFading, ListFilterIcon, NotebookPenIcon } from 'lucide-react'
-import authImage from '../assets/images/gallery/auth-dash.jpg'
-import bookingImage from '../assets/images/gallery/cinemasaga.png'
+import authImage from '../../assets/images/gallery/auth-dash.jpg'
+import bookingImage from '../../assets/images/gallery/cinemasaga.png'
 // import clipboardImage from '../assets/images/gallery/goman.jpg'
-import jarvisImage from '../assets/images/gallery/jarvis.png'
-import lostFoundImage from '../assets/images/gallery/lostfound.jpg'
-import adminImage from '../assets/images/gallery/ovs-admin.jpg'
-import userImage from '../assets/images/gallery/ovs-user.jpg'
-import portfolioImage from '../assets/images/gallery/porto.jpg'
-import weatherImage from '../assets/images/gallery/weather.jpg'
-import youtubeImage from '../assets/images/gallery/youtube.jpg'
+import jarvisImage from '../../assets/images/gallery/jarvis.png'
+import lostFoundImage from '../../assets/images/gallery/lostfound.jpg'
+import adminImage from '../../assets/images/gallery/ovs-admin.jpg'
+import userImage from '../../assets/images/gallery/ovs-user.jpg'
+import portfolioImage from '../../assets/images/gallery/porto.jpg'
+import weatherImage from '../../assets/images/gallery/weather.jpg'
+import youtubeImage from '../../assets/images/gallery/youtube.jpg'
 import { useState, useEffect } from 'react'
-import { fetchProjects } from '../services/api'
+import { fetchProjects } from '../../services/api'
 
 
 const localProjects = [

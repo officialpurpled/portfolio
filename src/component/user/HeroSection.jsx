@@ -1,7 +1,7 @@
 import { Box, Container, Flex, Grid, Heading, Image, Link, Text } from '@chakra-ui/react'
 import { BadgeCheck, Download, Phone } from 'lucide-react'
-import profileImage from '../assets/images/img1.jpg'
-import resumeFile from '../assets/files/resume.docx?url'
+import profileImage from '../../assets/images/img1.jpg'
+import resumeFile from '../../assets/files/resume.docx?url'
 
 export function Home() {
   return (

@@ -1,11 +1,11 @@
 import { Box, Flex, Image, Link } from '@chakra-ui/react'
 // import { Camera, GitFork, MessageCircle, Music2, X } from 'lucide-react'
-import portfolioLogo from '../assets/images/logo/portfolio.png'
-import whatsapp from '../assets/images/logo/whatsapp.svg'
-import x from '../assets/images/logo/x.svg'
-import github from '../assets/images/logo/git.svg'
-import instagram from '../assets/images/logo/instagram.svg'
-import tiktok from '../assets/images/logo/tiktok.svg'
+import portfolioLogo from '../../assets/images/logo/portfolio.png'
+import whatsapp from '../../assets/images/logo/whatsapp.svg'
+import x from '../../assets/images/logo/x.svg'
+import github from '../../assets/images/logo/git.svg'
+import instagram from '../../assets/images/logo/instagram.svg'
+import tiktok from '../../assets/images/logo/tiktok.svg'
 
 export function Navigation() {
   const socials = [

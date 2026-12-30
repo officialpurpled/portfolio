@@ -1,7 +1,7 @@
 import { useEffect, useRef } from 'react'
 import { Box, Container, Flex, Heading, Image, Link, Text } from '@chakra-ui/react'
 import { LucideGlobeCode } from 'lucide-react'
-import whatsapp from '../assets/images/logo/whatsapp.svg'
+import whatsapp from '../../assets/images/logo/whatsapp.svg'
 
 export function Footer() {
   const sectionRef = useRef(null)

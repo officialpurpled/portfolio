@@ -1,12 +1,12 @@
 import { Box, Heading, Image, SimpleGrid, Text } from '@chakra-ui/react'
 import { Palette, Terminal } from 'lucide-react'
-import canvaIcon from '../assets/images/about/canva.svg'
-import corelIcon from '../assets/images/about/corel-draw.svg'
-import jsIcon from '../assets/images/about/js.svg'
-import mongoIcon from '../assets/images/about/mongodb.svg'
-import photoshopIcon from '../assets/images/about/photoshop.svg'
-import reactIcon from '../assets/images/about/reactjs.svg'
-import nodeIcon from '../assets/images/about/nodejs.svg'
+import canvaIcon from '../../assets/images/about/canva.svg'
+import corelIcon from '../../assets/images/about/corel-draw.svg'
+import jsIcon from '../../assets/images/about/js.svg'
+import mongoIcon from '../../assets/images/about/mongodb.svg'
+import photoshopIcon from '../../assets/images/about/photoshop.svg'
+import reactIcon from '../../assets/images/about/reactjs.svg'
+import nodeIcon from '../../assets/images/about/nodejs.svg'
 
 const techStack = [
   ['Node.js + Express.js', nodeIcon, "Server-side architecture that's fast and reliable. Express handles the heavy lifting for backend logic that scales."],

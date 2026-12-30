@@ -1,11 +1,11 @@
 import { Box } from '@chakra-ui/react'
-import { About } from '../component/AboutSection'
-import { Contact } from '../component/ContactSection'
-import { Gallery } from '../component/GallerySection'
-import { Home } from '../component/HeroSection'
-import { Navigation } from '../component/navigation'
-import { Footer } from '../component/FooterSection'
-import { ScrollToTop } from '../component/ScrollToTop'
+import { About } from '../component/user/AboutSection'
+import { Contact } from '../component/user/ContactSection'
+import { Gallery } from '../component/user/GallerySection'
+import { Home } from '../component/user/HeroSection'
+import { Navigation } from '../component/user/navigation'
+import { Footer } from '../component/user/FooterSection'
+import { ScrollToTop } from '../component/user/ScrollToTop'
 
 function PublicPage() {
   return (

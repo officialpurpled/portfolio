@@ -1,3 +1,4 @@
+import SideBar from "@/component/admin/AdminSideBar"
 import { AuthContext } from "@/context/AuthContext"
 import { Button, Container, Text } from "@chakra-ui/react"
 import { useContext } from "react"
@@ -26,6 +27,7 @@ function AdminPage() {
         Log Out
       </Button>
 
+      <SideBar />
       <Outlet />
     </Container>
   )
